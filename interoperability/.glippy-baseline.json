@@ -1,4 +1,68 @@
 {
   "schema_version": 2,
-  "entries": []
+  "entries": [
+    {
+      "rule_id": "context/no-background",
+      "path": "runner.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "2238e1de94dee5bf2e24e69ddff22f22959f17acf7bcbd6438fd21efd80850d0",
+      "count": 2
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "runner.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "72c6e1eb4e5f5efb35ad611010c320f310d39451aa85320492797826e5b4b4fe",
+      "count": 5
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "runner.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "14bf53dad6768081453e3a835cfdbefa18afa1f38f0dcbfa6464af3f2c287c87",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "runner.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "2e77d5e099548cfb4ad5af9973fb4082c2ceb01e7fc6409127c0947c554ddc24",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "runner.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "6c3bab787dbf22c482212173b57852f5530c651cad873a229f0039b756b0a35c",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "runner.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "864a16f8d6f1a277839c3319de4ccee270ab90e76e95933ff9e3b83a4d5cb144",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "runner.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "a7227d43743831027cd47cb91597dfca6cb9767bfa73130d1198db5d45aac0d3",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "runner.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "b2a96fa21ab581a701fc6a8755807a9280b6000299c44b3f831fa40f6a86cc9a",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "runner.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "bc6a0670b76627ed0485a32db33c6dc183aa93bbfa96d5c28becc9f120ca007c",
+      "count": 1
+    }
+  ]
 }
