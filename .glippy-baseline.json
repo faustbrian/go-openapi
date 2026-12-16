@@ -2,6 +2,20 @@
   "schema_version": 2,
   "entries": [
     {
+      "rule_id": "context/no-stored-context",
+      "path": "compose/filter.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "09b31aeda60763c84181a563a27a97508e87aff32f7bfd779d76b41bfad2cbce",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "compose/merge.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "35dcfbef0d338cbe791f93d82edd3d46f0efbba02eaa3babbab1dd964b4ac30d",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "compose/merge.go",
       "message_key": "missing-cases",
@@ -23,10 +37,24 @@
       "count": 6
     },
     {
+      "rule_id": "context/no-stored-context",
+      "path": "convert/oas30.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "92dd74b84538b3e036d0b98856d5496e58fb9139b19fbd522f9eae1716029931",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "convert/oas30.go",
       "message_key": "missing-cases",
       "source_fingerprint": "ffaa09e7bd26f8ea8b8b91ab633f37e56c74e037b441f79cdbae1c893f24948a",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "convert/oas31.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "2b2fa0a29b7305d53b62cab5324e6f99d1b4a42520916819180a397827d7385b",
       "count": 1
     },
     {
@@ -41,6 +69,34 @@
       "path": "convert/oas31.go",
       "message_key": "missing-cases",
       "source_fingerprint": "8c253ec5364b5863751cd2c8257921cf31a9d66e6641c5b9efc65b6accd73bdd",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "convert/oas32.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "663a42c5a568ad8757703520a56ffed19843805ea1c596811feafe7d71b1511b",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "convert/swagger.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "8feaf2ec4ae764093036cb5b99a04529af55818c0c6cd7c6ab1bb5a68f5cfe00",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "convert/swagger20_downgrade.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "fba0ffafc70aa22e3bf40e181b0cbfbae929377b9847da0b4c756285334aa05a",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "diff/operations.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "6241c753b8953f1759db08711e4180be712d172420e17b3ed49caf0928e3320d",
       "count": 1
     },
     {
@@ -121,6 +177,27 @@
       "count": 1
     },
     {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "internal/modelgen/generate.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "c2ed2f9b669d5d101f0dc7c5678da729ee6dbd9d32725c583d3de8b43000440f",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "internal/modelgen/generate.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "fd6fbb92f4dc54db6b8067ee338b9207997b33c9a0a1c797eee18329a40d4a29",
+      "count": 1
+    },
+    {
+      "rule_id": "lifecycle/no-process-control",
+      "path": "internal/modelgen/generate.go",
+      "message_key": "noprocesscontrol",
+      "source_fingerprint": "fee5b89f6b128173ba98be59add3a56c94211b7e00e7d6efcd524e6844610f90",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "internal/modelgen/generate.go",
       "message_key": "missing-cases",
@@ -139,6 +216,13 @@
       "path": "internal/modelgen/generate.go",
       "message_key": "missing-cases",
       "source_fingerprint": "c9cd4f2b5609ad5522d29c7b428eac7ce0973782b62ac9a49dd44c7a2f2aa77e",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "internal/quality/cmd/dependencyaudit/main.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "647b92eb7a3898cf1fbab450a827cd6f55e4d92701e3ea0d5e62d1f8c405d1c4",
       "count": 1
     },
     {
@@ -261,6 +345,13 @@
       "count": 2
     },
     {
+      "rule_id": "context/no-stored-context",
+      "path": "media/serialization_type.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "18866f216f6d874f1646ff15457383fff3c7d89427b03ba576b116f036560c9e",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "media/serialization_type.go",
       "message_key": "missing-cases",
@@ -338,10 +429,38 @@
       "count": 1
     },
     {
+      "rule_id": "context/no-stored-context",
+      "path": "parse/json.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "66535a89bcbfb735901ec9e7f9bbde89a3aa5ede8ba8e7ada13a28ccd0f6b95e",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "parse/json.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "ea06ae1caedb0e28ff6b19de8c8c8703657358bceac153293093ff8b548b1438",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "parse/yaml.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "c0a7a577be0d486e12d5dd2e15df9e761866fcb14776043ecc3b152f11262b8a",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "parse/yaml.go",
       "message_key": "missing-cases",
       "source_fingerprint": "22b2603349503a27c71c8e7356b0c09680f2cad48beb997ce4cc57dfc4b666bd",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "reference/bundle.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "84106f8ad940c4b97481c17a418b45b94c1225c178a0b3f48048ace34b8509a0",
       "count": 1
     },
     {
@@ -370,6 +489,13 @@
       "path": "reference/bundle.go",
       "message_key": "missing-cases",
       "source_fingerprint": "d92eefe37c08709f511365b20a2260265f5a3e6513ac7d73c677a6db86188f50",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "reference/dereference.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "0846554346d7133a4d1a52ef71630b2eda5a0aaa9f3f38b542ac35eb29fc2fc7",
       "count": 1
     },
     {
@@ -405,6 +531,13 @@
       "path": "reference/fuzz_test.go",
       "message_key": "nil-method-call",
       "source_fingerprint": "ac74e13bc5203b9b3427d1723ecd14bf9c8ffae7005e9e75bb8dd073f308a5ef",
+      "count": 1
+    },
+    {
+      "rule_id": "http/client-timeout",
+      "path": "reference/http_resolver.go",
+      "message_key": "httpclienttimeout",
+      "source_fingerprint": "dd1358a3d73ed69ff356baec4bc0b52db101ad42d32f024e762045fae19777ba",
       "count": 1
     },
     {
@@ -478,6 +611,13 @@
       "count": 5
     },
     {
+      "rule_id": "context/no-stored-context",
+      "path": "serialize/json.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "516053ec6105d198043fb216b31590b24641d312f89d9fafa028f96255239d79",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "serialize/json.go",
       "message_key": "missing-cases",
@@ -496,6 +636,20 @@
       "path": "serialize/json.go",
       "message_key": "missing-cases",
       "source_fingerprint": "caf58d2d66ec97e26e36a6e5fc6f8da86646327f1610323b4cd2aece8dd58eb4",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "serialize/yaml.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "07b95880fb7f952ae0a1d7a9c22133b3e785b50a65f94659b7d4036e9ec98fda",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "serialize/yaml.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "ff25d985bb7bdbcc35b21bf5264ddf5c2fdc2033d5ec3e404afc7a6b480ab6f0",
       "count": 1
     },
     {
@@ -597,10 +751,24 @@
       "count": 1
     },
     {
+      "rule_id": "context/no-stored-context",
+      "path": "validate/links.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "9faea0bf0a906bbcf67aa28234f8d136dc5e72e00d907f5421f2fee3a09d8508",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "validate/links.go",
       "message_key": "missing-cases",
       "source_fingerprint": "cdcde47dbe497140e1ecfc7f82b508818f77bd341573ebcad3a3a5058a8b9773",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "validate/media_types.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "d74d470d043a45b74e796a1a64d1d86bcb49bc18d256d23c55700011ff8fc7d2",
       "count": 1
     },
     {
@@ -609,6 +777,13 @@
       "message_key": "missing-cases",
       "source_fingerprint": "a60d32fcfe95edaede03d7a677b583540e662adebbbf3582c2c1563731d5834d",
       "count": 4
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "validate/operations.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "fbba39e572091a0d19d501ca20a2ff964a140553b19d66df7667273fa17d0924",
+      "count": 1
     },
     {
       "rule_id": "missing-enum-switch-case",
