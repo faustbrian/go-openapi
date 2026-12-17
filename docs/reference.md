@@ -939,53 +939,26 @@ Deliberate boundaries remain:
 
 ## Development gates
 
-The root Makefile delegates repository validation and module checks to the
-shared Golib CLI pinned in `.golib.yaml`:
+`scripts/check.sh` runs vet, race-enabled tests, glippy lint, govulncheck and
+gosec for both modules; CI also compares the root module's exported API with
+the pull request's base. Standalone tests, seeds and focused active fuzzing are
+documented in [CONTRIBUTING.md](../CONTRIBUTING.md#verification). The
+proportional assurance policy in [`AGENTS.md`](../AGENTS.md) controls which
+checks apply.
+
+CI also runs the package-owned operations:
 
 ```sh
-make inventory
-make check
-make ci
+go test ./internal/specification ./internal/modelgen -count=1
+go generate .
+go test ./internal/specification/cmd/provenance -count=1
+go run ./internal/specification/cmd/provenance -root .
+OPENAPI_INTEROPERABILITY_MODE=candidate scripts/check-interoperability.sh
+go test -tags publicinterop . -run '^TestPinnedPublicDescriptions$' -count=1 -timeout=5m
 ```
 
-`make check` and `make ci` use the bounded local route; `make ci` adds repository
-and offline specification/decision validation. Selected compiler and HTTP-slot
-races run once with a combined three-minute bound. Standalone tests, seeds,
-focused active fuzzing and optional package-local mutation are documented in
-[CONTRIBUTING.md](../CONTRIBUTING.md#verification). PR, main and scheduled
-shared CI remain bounded. Select full campaigns with `make check-full` or the
-explicit `release_dry_run: true` workflow input, and upstream authority with
-`make specification-check-online`. Read the attributable gate
-results rather than treating a successful baseline run as proof that every
-release, race, fuzz, mutation, or performance check ran. The proportional
-assurance policy in [`AGENTS.md`](../AGENTS.md) controls which checks apply.
-
-Use the current CLI for explicit checks:
-
-```sh
-golib coverage --module .
-golib mutation --module .
-golib api check --module .
-golib docs check --module .
-golib release check --module .
-golib release dry-run --module .
-```
-
-The API check uses `api/v2.txt`, as configured in `.golib.yaml`; it is not a
-comparison against `HEAD^` or proof of compatibility with published v1.
-Coverage and mutation checks follow the pinned tooling and module policy;
-there are no root Make targets or environment overrides for their thresholds.
-Release rehearsal exercises the selected release contract and task-owned
-module-proxy resolution. Separate migrated-consumer compilation and public
-publication verification remain necessary for those claims.
-
-Package-owned operations remain available through their explicit Makefile:
-
-```sh
-make -f verification/package.mk conformance
-make -f verification/package.mk interoperability
-make -f verification/package.mk performance
-```
+`scripts/check-performance.sh` remains available for the named allocation
+budgets.
 
 Conformance checks specification extraction, model generation, generated-file
 drift and offline provenance. Pinned revisions and checksums are recorded in
@@ -993,10 +966,8 @@ drift and offline provenance. Pinned revisions and checksums are recorded in
 interpretations and accepted errata in the
 [specification decision register](specification-decisions.md).
 
-All 27 native fuzz targets and their 1,000-execution/two-minute budgets remain
-configured in `.golib.yaml` for explicit full qualification; changed-source CI
-selects bounded causal smoke instead of replaying every full budget.
-There is no `FUZZ_TIME` root override. Performance workloads, allocation
+CI runs all 27 native fuzz targets with their 1,000-execution/two-minute
+budgets. Performance workloads, allocation
 budgets, limitations and capture instructions are documented in
 [performance evidence](performance.md).
 

@@ -20,6 +20,16 @@
   now gets `openapi.document.pattern` even when nothing references it.
 - OPENAPI-DEC-011 sha256:968315b0fc7a07942d41f35c0b9853f31c40ca86e37fa4c334164da2e554f14a
 
+### Changed
+
+- Run CI with this repository's own `scripts/check.sh` and standard tools
+  pinned in `tools/go.mod`: `go vet`, race-enabled tests, glippy, govulncheck,
+  gosec, gitleaks and apidiff, plus the existing conformance and
+  interoperability checks. The repository no longer depends on
+  go-library-tools; `.golib.yaml`, `modules.json`, `packages.json`, the
+  Makefiles, the cspell setup, the API text baselines and the `.verification`
+  evidence are removed.
+
 ## 2.1.0 - 2026-10-22
 
 ### Changed

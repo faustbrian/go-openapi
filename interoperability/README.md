@@ -15,7 +15,7 @@ uses a zero pseudo-version placeholder with a local replacement; it does not
 qualify a public release:
 
 ```sh
-make -f verification/package.mk interoperability
+OPENAPI_INTEROPERABILITY_MODE=candidate scripts/check-interoperability.sh
 ```
 
 After publication, check the public module from the repository root:

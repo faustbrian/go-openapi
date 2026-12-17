@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/faustbrian/go-openapi/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-openapi/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-openapi/actions/workflows/ci.yml)
-[![Documentation](https://img.shields.io/badge/docs-checked_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-openapi/v2.svg)](https://pkg.go.dev/github.com/faustbrian/go-openapi/v2)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-openapi?sort=semver)](https://github.com/faustbrian/go-openapi/releases)
 [![Go](https://img.shields.io/badge/go-1.27.0-00ADD8?logo=go)](https://go.dev/)
@@ -131,9 +130,6 @@ specification behavior, security, performance, interoperability, and
 maintainer references. The [specification decision register](docs/specification-decisions.md)
 records intentional behavior where specification text or ecosystem practice
 requires an explicit choice.
-Shared construction, ownership, lifecycle, and composition expectations are in
-the versioned [Golib ecosystem index](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md)
-and its [Protocols and descriptions family](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/design-language.md#package-families-and-selection).
 
 For adoption and maintenance, see the [executable examples](example_test.go),
 [FAQ and troubleshooting](docs/faq.md), [compatibility policy](COMPATIBILITY.md),
@@ -146,12 +142,10 @@ the [changelog](CHANGELOG.md).
 ## Development
 
 `GOWORK=off go test ./...` runs standalone untagged tests and fuzz seeds in the
-selected module. `make check` and `make ci` use the public verifier's bounded
-local route with selected compiler/resolver races; `make check-full` retains
-full fuzz, conformance, interoperability and performance campaigns. See
+selected module. Run `scripts/check.sh` for the same checks CI runs. See
 [CONTRIBUTING.md](CONTRIBUTING.md#verification) for focused active fuzzing,
-optional local mutation and explicit online/release boundaries before changing
-generated views, normative requirements or compatibility behavior.
+conformance and interoperability checks before changing generated views,
+normative requirements or compatibility behavior.
 
 ## Related packages
 
@@ -168,8 +162,3 @@ MIT. See [LICENSE](LICENSE).
 ## Documentation navigation
 
 [Complete documentation map](docs/README.md#complete-documentation-map) · [Current source package map](docs/package-map.md)
-
-Use the [versioned ecosystem entry](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md) for package
-selection. The [frozen compatibility cohort](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/compatibility-sets.md)
-is separate from current package releases and unpublished source changes.
-Adopting them does not silently update that cohort.

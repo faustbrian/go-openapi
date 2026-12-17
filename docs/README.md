@@ -1,6 +1,6 @@
 # Documentation
 
-[Repository entry](../README.md) · [Versioned ecosystem](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/README.md)
+[Repository entry](../README.md)
 
 `openapi` parses, models, validates, transforms, and compares Swagger and
 OpenAPI documents. Start with the README quickstart, then use the sections
@@ -50,5 +50,4 @@ as current release documentation.
 - [Performance and complexity evidence](performance.md) — `docs/performance.md`
 - [Feature reference](reference.md) — `docs/reference.md`
 - [Security and trust-boundary model](security.md) — `docs/security.md`
-- [Source documentation audit](source-documentation-audit.md) — `docs/source-documentation-audit.md`
 - [Specification decisions](specification-decisions.md) — `docs/specification-decisions.md`

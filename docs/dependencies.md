@@ -30,10 +30,9 @@ The license gate independently scans the packages that are actually built.
    classification.
 4. Review the pinned source and license, ownership, release activity,
    vulnerability advisories, transitive graph, and replacement strategy.
-5. Run the affected module contract and selected security checks through the
-   pinned shared tooling. Inspect attributable vulnerability, secret, license
-   and SBOM results; `make ci` is not proof that unselected gates ran. See the
-   [current gate guide](reference.md#development-gates).
+5. Run the affected module contract and security checks with
+   `scripts/check.sh`. Inspect attributable vulnerability and secret results.
+   See the [current gate guide](reference.md#development-gates).
 
 YAML 3.0.5 removes the upstream dependency-test graph. The root module no
 longer selects `gopkg.in/check.v1` or its `kr/*` support modules; the
