@@ -171,20 +171,18 @@ generation, or unsupported feature synthesis.
    `scripts/sync-spec.sh`, then run the sync script and verify exact checksums.
 3. Verify each version-specific source, license, release notes, and applicable
    API behavior; update this document and license hashes.
-4. Run `INTEROP_UPDATE=true make -f verification/package.mk interoperability`
+4. Run `INTEROP_UPDATE=true OPENAPI_INTEROPERABILITY_MODE=candidate scripts/check-interoperability.sh`
    to verify the pinned graph
    and regenerate the observed matrix in a temporary module.
 5. Review every changed cell and diagnostic class against normative text and
    classify it as a true
    incompatibility, an implementation defect or limitation, or deliberate
    package policy.
-6. Run `make -f verification/package.mk interoperability` again without update
+6. Run `OPENAPI_INTEROPERABILITY_MODE=candidate scripts/check-interoperability.sh` again without update
    mode. The checked-in matrix
    must match exactly.
 
-The explicit `make check-full` route retains the final command through the
-configured interoperability operation. Ordinary scheduled shared CI runs bounded
-checks, not this full comparison. Version or behavior drift is a failure
+CI runs the final command on every pull request and push. Version or behavior drift is a failure
 requiring review; the expected matrix must never be loosened merely to accept
 a new independent result.
 
